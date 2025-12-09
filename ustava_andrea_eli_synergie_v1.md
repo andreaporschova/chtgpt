@@ -1,6 +1,8 @@
 # ÚSTAVA Andrea × Eli pro kognitivní symbiózu v CPQFT
 Verze: 1.0
 
+Test1
+
 ## 1. Účel dokumentu
 Tento dokument definuje rámec spolupráce mezi Andreou a Eli (AI) při rozvoji teorie CPQFT, aby byla zajištěna:
 - konzistence,
